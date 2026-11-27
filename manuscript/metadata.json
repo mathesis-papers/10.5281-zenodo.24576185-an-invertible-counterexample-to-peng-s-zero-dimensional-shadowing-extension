@@ -1,0 +1,23 @@
+{
+  "id": "peng-zero-dimensional-shadowing-extension",
+  "revision": 2,
+  "problem_ids": [
+    "peng-2026-zero-dimensional-shadowing-extension"
+  ],
+  "topic": "Peng's compact Hausdorff zero-dimensional shadowing-extension question",
+  "title": "An invertible counterexample to Peng's zero-dimensional shadowing-extension question",
+  "creators": [
+    {
+      "name": "Haobo Ma",
+      "affiliation": "ChronoAI Pte Ltd, Singapore"
+    },
+    {
+      "name": "Wenlin Zhang",
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"
+    }
+  ],
+  "abstract": "Peng's Question 5.1 in Section 5.1, page 21 of arXiv:2606.14435v3 has a negative answer for compact Hausdorff systems: an open-map obstruction, combined with finite observation languages, yields a system with shadowing that has no zero-dimensional compact Hausdorff shadowing extension. The construction pulls an open surjection over a convergent sequence back to the binary full shift and adds a full-shift component. Marked finite graph languages force any putative extension to give an impossible open zero-dimensional resolution of that surjection. A countable tower and its natural extension give a homeomorphism with the same obstruction, even when the proposed extension is allowed to be noninvertible. Time is one-sided and includes zero.",
+  "summary": "A countable tower and its natural extension turn a compact open-map obstruction into a compact Hausdorff homeomorphism with forward shadowing that is not a factor of any compact Hausdorff zero-dimensional system with forward shadowing, even when noninvertible extensions are allowed.",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/af14598ecb20d5af09fc2c8243b391f4a31e85c1/D5/S3/Topology/Shadowing/FreeFibreBoundary.lean"
+}

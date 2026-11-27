@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, cite it."
+title: "An invertible counterexample to Peng's zero-dimensional shadowing-extension question"
+authors:
+  - name: "Haobo Ma"
+  - name: "Wenlin Zhang"
+date-released: "2026-11-27"
+version: "2"
+url: "https://mathesis-omega-research.apps.chrono-ai.fun/papers/peng-zero-dimensional-shadowing-extension?version=2"
+license: "CC-BY-4.0"

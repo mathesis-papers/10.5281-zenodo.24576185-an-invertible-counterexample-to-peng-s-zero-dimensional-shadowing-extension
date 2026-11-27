@@ -1,0 +1,27 @@
+{
+  "status": "pass",
+  "file_digests_checked": 4,
+  "marked_graph_encodings": {
+    "marked_graph_cases": 530,
+    "word_lengths": [
+      0,
+      6
+    ],
+    "vertex_counts": [
+      0,
+      2
+    ],
+    "language_set_comparisons": 3710,
+    "infinite_path_prefix_rule": "A prefix is included exactly when its final vertex can reach a directed cycle."
+  },
+  "saturated_image_identity": {
+    "finite_instances": 1036,
+    "domain_sizes": [
+      0,
+      3
+    ],
+    "observation_codomain_size": 2,
+    "identity": "phi(W intersect Y0) = phi(W) intersect S0, where W is contained in Q and Y0 = Q intersect phi^-1(S0)."
+  },
+  "scope": "Finite encoding identities and source-file integrity. The topological existence theorem is established by the written argument and the cited formal declarations."
+}

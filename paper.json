@@ -31,6 +31,7 @@
     "concept_doi": "10.5281/zenodo.24576185",
     "current_version": 2,
     "doi": "10.5281/zenodo.24576186",
+    "kind": "note",
     "lean_source": {
       "revision": "af14598ecb20d5af09fc2c8243b391f4a31e85c1",
       "url": "https://github.com/the-omega-institute/trureturing/blob/af14598ecb20d5af09fc2c8243b391f4a31e85c1/D5/S3/Topology/Shadowing/FreeFibreBoundary.lean"
@@ -55,10 +56,12 @@
     "title": "An invertible counterexample to Peng's zero-dimensional shadowing-extension question",
     "versions": [
       {
+        "changelog": null,
         "previous_version": null,
         "published_on": "2026-11-27T18:58:57.337406677Z",
         "revision": "2",
-        "version": 2
+        "version": 2,
+        "version_label": null
       }
     ],
     "work": "peng-zero-dimensional-shadowing-extension"

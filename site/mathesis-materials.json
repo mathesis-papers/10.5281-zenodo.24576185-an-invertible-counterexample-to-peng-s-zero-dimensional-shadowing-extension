@@ -1,11 +1,11 @@
 {
-  "schema": "mathesis.materials.v1",
-  "work": "peng-zero-dimensional-shadowing-extension",
-  "version": 2,
-  "repository_url": "https://github.com/mathesis-papers/peng-zero-dimensional-shadowing-extension",
-  "site_url": "https://papers.trureturing.org/peng-zero-dimensional-shadowing-extension/",
   "doi": "10.5281/zenodo.24576186",
   "reading": {},
+  "repository_url": "https://github.com/mathesis-papers/peng-zero-dimensional-shadowing-extension",
+  "schema": "mathesis.materials.v1",
+  "site_url": "https://papers.trureturing.org/peng-zero-dimensional-shadowing-extension/",
   "slides": [],
-  "visualizations": []
+  "version": 2,
+  "visualizations": [],
+  "work": "peng-zero-dimensional-shadowing-extension"
 }
